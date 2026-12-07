@@ -1,0 +1,20 @@
+{
+  "name": "pan_python",
+  "package": "pan-python",
+  "version": "1.0.0",
+  "title": "مكتبة pan_python — مكتبة pan للغة APL للغة APL",
+  "description": "مكتبة pan للغة APL. كلمات عربية للغة APL تلف حزمة pan.",
+  "entry": "pan_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pan-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pan_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pan_python"
+}
