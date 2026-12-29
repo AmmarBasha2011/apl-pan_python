@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pan_python للغة APL
 
 مكتبة pan للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pan`.
